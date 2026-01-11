@@ -1,0 +1,15 @@
+{
+  "name": "learn-ssrf",
+  "version": "1.0.0",
+  "description": "SSRF teaching examples (vulnerable + mitigated)",
+  "main": "ssrf-vulnerable.js",
+  "scripts": {
+    "start:vuln": "node ssrf-vulnerable.js",
+    "start:mitigated": "node ssrf-mitigated.js",
+    "start:redirect:vuln": "node ssrf-redirect-vuln.js",
+    "start:redirect:safe": "node ssrf-redirect-safe.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
